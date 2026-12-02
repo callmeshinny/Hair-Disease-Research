@@ -1,0 +1,10 @@
+sample_id,test,other,d,n,ncc
+S0001,test/Male Pattern Baldness/male_pattern_baldness_0862.jpg,train/Male Pattern Baldness/male_pattern_baldness_0839.jpg,8,0,-1.0
+S0002,test/Seborrheic Dermatitis/seborrheic_dermatitis_0445.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0070.jpg,8,0,-1.0
+S0003,test/Telogen Effluvium/telogen_effluvium_0543.jpg,train/Telogen Effluvium/telogen_effluvium_0211.jpg,4,6,0.956
+S0004,test/Telogen Effluvium/telogen_effluvium_0268.jpg,train/Telogen Effluvium/telogen_effluvium_0864.jpg,8,0,-1.0
+S0005,test/Lichen Planus/lichen_planus_0628.jpg,train/Lichen Planus/lichen_planus_0318.jpg,8,3,0.3522
+S0006,test/Seborrheic Dermatitis/seborrheic_dermatitis_0103.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0044.jpg,8,0,-1.0
+S0007,test/Contact Dermatitis/contact_dermatitis_0200.jpg,train/Contact Dermatitis/contact_dermatitis_0382.jpg,8,4,0.7515
+S0008,test/Male Pattern Baldness/male_pattern_baldness_0992.jpg,train/Male Pattern Baldness/male_pattern_baldness_0112.jpg,8,4,-0.0435
+S0009,test/Male Pattern Baldness/male_pattern_baldness_0604.jpg,train/Male Pattern Baldness/male_pattern_baldness_0008.jpg,8,0,-1.0

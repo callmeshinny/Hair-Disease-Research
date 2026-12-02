@@ -1,0 +1,9 @@
+Figure: Data leakage in the Kaggle hair-disease dataset.
+
+Each row shows one photo from a public source (left, black frame) and a selection of its augmented copies (crops, flips, rotations, colour changes) found in the Kaggle dataset, labelled with the Kaggle split of each copy (train = blue, val = orange, test = red). Alopecia Areata: 39 copies (26 train / 7 val / 6 test). Psoriasis: 35 copies (24 train / 4 val / 7 test). Folliculitis: 37 copies (31 train / 4 val / 2 test).
+
+Because copies of the same photo sit in both the training and the test split, the original test accuracy (88.82%) largely measures recognition of photos already seen in training.
+
+Key numbers: at least 93.7% of the Kaggle test images (1,643 of 1,753) have a near-duplicate (the same source photo) in train or val. 438 Kaggle Alopecia Areata images trace back to only 16 external originals; Folliculitis 483 images to 20; Psoriasis 250 to 11.
+
+Method: perceptual hashing to find candidates, confirmed by SIFT + RANSAC (>= 8 inliers and NCC >= 0.6) or by visual review. Copy counts are lower bounds (only the nearest candidates were verified).

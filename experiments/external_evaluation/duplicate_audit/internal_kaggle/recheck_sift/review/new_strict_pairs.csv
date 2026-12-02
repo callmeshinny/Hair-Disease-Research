@@ -1,0 +1,33 @@
+new_id,test,other,old_tier,n,ncc
+N001,test/Male Pattern Baldness/male_pattern_baldness_1144.jpg,train/Male Pattern Baldness/male_pattern_baldness_0478.jpg,probable_d10,119,0.999
+N002,test/Tinea Capitis/tinea_capitis_0584.jpg,train/Tinea Capitis/tinea_capitis_0385.jpg,possible_d12,88,0.998
+N003,test/Folliculitis/folliculitis_0649.jpg,train/Folliculitis/folliculitis_0283.jpg,probable_d10,42,0.996
+N004,test/Tinea Capitis/tinea_capitis_0250.jpg,train/Tinea Capitis/tinea_capitis_0077.jpg,probable_d10,173,0.999
+N005,test/Lichen Planus/lichen_planus_0889.jpg,train/Lichen Planus/lichen_planus_0135.jpg,probable_d10,92,0.997
+N006,test/Tinea Capitis/tinea_capitis_1030.jpg,train/Tinea Capitis/tinea_capitis_0632.jpg,possible_d12,55,0.978
+N007,test/Head Lice/head_lice_0313.jpg,train/Head Lice/head_lice_0242.jpg,possible_d12,154,0.995
+N008,test/Head Lice/head_lice_0647.jpg,train/Head Lice/head_lice_0494.jpg,possible_d12,66,0.995
+N009,test/Male Pattern Baldness/male_pattern_baldness_0538.jpg,train/Male Pattern Baldness/male_pattern_baldness_0716.jpg,possible_d12,30,0.999
+N010,test/Tinea Capitis/tinea_capitis_0111.jpg,train/Tinea Capitis/tinea_capitis_0884.jpg,probable_d10,17,0.989
+N011,test/Lichen Planus/lichen_planus_0377.jpg,train/Lichen Planus/lichen_planus_0501.jpg,possible_d12,104,0.997
+N012,test/Telogen Effluvium/telogen_effluvium_0702.jpg,train/Telogen Effluvium/telogen_effluvium_0219.jpg,probable_d10,57,0.99
+N013,test/Head Lice/head_lice_0362.jpg,train/Head Lice/head_lice_0180.jpg,probable_d10,152,0.994
+N014,test/Tinea Capitis/tinea_capitis_0403.jpg,train/Tinea Capitis/tinea_capitis_0170.jpg,probable_d10,197,1.0
+N015,test/Psoriasis/psoriasis_0064.jpg,train/Psoriasis/psoriasis_0621.jpg,probable_d10,133,0.997
+N016,test/Head Lice/head_lice_0688.jpg,train/Head Lice/head_lice_0236.jpg,probable_d10,36,0.984
+N017,test/Lichen Planus/lichen_planus_0134.jpg,val/Lichen Planus/lichen_planus_0514.jpg,possible_d12,97,0.996
+N018,test/Seborrheic Dermatitis/seborrheic_dermatitis_1091.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0042.jpg,probable_d10,137,0.998
+N019,test/Tinea Capitis/tinea_capitis_0052.jpg,train/Tinea Capitis/tinea_capitis_0339.jpg,probable_d10,120,0.997
+N020,test/Head Lice/head_lice_0671.jpg,train/Head Lice/head_lice_0941.jpg,possible_d12,192,0.979
+N021,test/Seborrheic Dermatitis/seborrheic_dermatitis_1133.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0520.jpg,probable_d10,61,0.994
+N022,test/Tinea Capitis/tinea_capitis_0043.jpg,train/Tinea Capitis/tinea_capitis_0187.jpg,probable_d10,47,0.991
+N023,test/Head Lice/head_lice_0129.jpg,train/Head Lice/head_lice_0127.jpg,possible_d12,97,0.993
+N024,test/Head Lice/head_lice_0238.jpg,train/Head Lice/head_lice_0242.jpg,probable_d10,215,0.994
+N025,test/Tinea Capitis/tinea_capitis_0777.jpg,train/Tinea Capitis/tinea_capitis_0187.jpg,probable_d10,43,0.994
+N026,test/Head Lice/head_lice_0452.jpg,train/Head Lice/head_lice_0397.jpg,possible_d12,98,0.994
+N027,test/Lichen Planus/lichen_planus_0951.jpg,train/Lichen Planus/lichen_planus_0966.jpg,probable_d10,78,0.996
+N028,test/Head Lice/head_lice_0809.jpg,train/Head Lice/head_lice_0165.jpg,possible_d12,117,0.994
+N029,test/Head Lice/head_lice_0456.jpg,val/Head Lice/head_lice_1088.jpg,probable_d10,135,0.993
+N030,test/Lichen Planus/lichen_planus_0896.jpg,train/Lichen Planus/lichen_planus_0217.jpg,probable_d10,149,0.999
+N031,test/Head Lice/head_lice_0684.jpg,val/Head Lice/head_lice_0640.jpg,possible_d12,61,0.995
+N032,test/Tinea Capitis/tinea_capitis_1088.jpg,train/Tinea Capitis/tinea_capitis_0618.jpg,probable_d10,26,0.995

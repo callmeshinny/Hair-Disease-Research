@@ -1,0 +1,37 @@
+{
+ "DermNet (HF WahajRaza/Dermnet)": {
+  "n": 3635,
+  "exact_md5_dups": 91,
+  "pairs_phash_le4": 145,
+  "pairs_flipped_copy": 3,
+  "images_in_any_pair": 272
+ },
+ "Fitzpatrick17k (confirmed)": {
+  "n": 41,
+  "exact_md5_dups": 0,
+  "pairs_phash_le4": 0,
+  "pairs_flipped_copy": 0,
+  "images_in_any_pair": 0
+ },
+ "GitHub Roy & Protity": {
+  "n": 85,
+  "exact_md5_dups": 0,
+  "pairs_phash_le4": 0,
+  "pairs_flipped_copy": 0,
+  "images_in_any_pair": 0
+ },
+ "Mendeley 32 Curated Categories (Pediculosis Capitis)": {
+  "n": 82,
+  "exact_md5_dups": 0,
+  "pairs_phash_le4": 1,
+  "pairs_flipped_copy": 0,
+  "images_in_any_pair": 2
+ },
+ "Roboflow Head lice AI v2": {
+  "n": 2778,
+  "exact_md5_dups": 1,
+  "pairs_phash_le4": 209,
+  "pairs_flipped_copy": 184,
+  "images_in_any_pair": 723
+ }
+}

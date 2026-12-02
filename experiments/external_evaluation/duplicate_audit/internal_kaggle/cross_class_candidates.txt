@@ -1,0 +1,23 @@
+X1	6	test/Contact Dermatitis/contact_dermatitis_0804.jpg	train/Seborrheic Dermatitis/seborrheic_dermatitis_0851.jpg
+X2	6	test/Contact Dermatitis/contact_dermatitis_0821.jpg	val/Seborrheic Dermatitis/seborrheic_dermatitis_0735.jpg
+X3	6	test/Contact Dermatitis/contact_dermatitis_0901.jpg	train/Seborrheic Dermatitis/seborrheic_dermatitis_0073.jpg
+X4	4	test/Contact Dermatitis/contact_dermatitis_0937.jpg	train/Seborrheic Dermatitis/seborrheic_dermatitis_1045.jpg
+X5	6	test/Contact Dermatitis/contact_dermatitis_1070.jpg	train/Telogen Effluvium/telogen_effluvium_0896.jpg
+X6	6	test/Folliculitis/folliculitis_0346.jpg	train/Alopecia Areata/alopecia_areata_0602.jpg
+X7	6	test/Lichen Planus/lichen_planus_0231.jpg	train/Folliculitis/folliculitis_0227.jpg
+X8	6	test/Male Pattern Baldness/male_pattern_baldness_0081.jpg	train/Telogen Effluvium/telogen_effluvium_0261.jpg
+X9	6	test/Male Pattern Baldness/male_pattern_baldness_0519.jpg	train/Telogen Effluvium/telogen_effluvium_0703.jpg
+X10	6	test/Male Pattern Baldness/male_pattern_baldness_1125.jpg	train/Telogen Effluvium/telogen_effluvium_0058.jpg
+X11	6	test/Psoriasis/psoriasis_0215.jpg	val/Seborrheic Dermatitis/seborrheic_dermatitis_0877.jpg
+X12	2	test/Psoriasis/psoriasis_0927.jpg	val/Seborrheic Dermatitis/seborrheic_dermatitis_0877.jpg
+X13	6	test/Seborrheic Dermatitis/seborrheic_dermatitis_0445.jpg	train/Contact Dermatitis/contact_dermatitis_0968.jpg
+X14	6	test/Seborrheic Dermatitis/seborrheic_dermatitis_0579.jpg	train/Lichen Planus/lichen_planus_0336.jpg
+X15	6	test/Seborrheic Dermatitis/seborrheic_dermatitis_0628.jpg	train/Contact Dermatitis/contact_dermatitis_0354.jpg
+X16	6	test/Seborrheic Dermatitis/seborrheic_dermatitis_0882.jpg	train/Alopecia Areata/alopecia_areata_0239.jpg
+X17	6	test/Seborrheic Dermatitis/seborrheic_dermatitis_1134.jpg	val/Psoriasis/psoriasis_0427.jpg
+X18	6	test/Telogen Effluvium/telogen_effluvium_0036.jpg	train/Male Pattern Baldness/male_pattern_baldness_0372.jpg
+X19	6	test/Telogen Effluvium/telogen_effluvium_0137.jpg	train/Male Pattern Baldness/male_pattern_baldness_0984.jpg
+X20	6	test/Telogen Effluvium/telogen_effluvium_0268.jpg	train/Male Pattern Baldness/male_pattern_baldness_0592.jpg
+X21	6	test/Telogen Effluvium/telogen_effluvium_0937.jpg	train/Male Pattern Baldness/male_pattern_baldness_0240.jpg
+X22	6	test/Telogen Effluvium/telogen_effluvium_1008.jpg	train/Contact Dermatitis/contact_dermatitis_0858.jpg
+X23	6	test/Tinea Capitis/tinea_capitis_0854.jpg	train/Lichen Planus/lichen_planus_0486.jpg

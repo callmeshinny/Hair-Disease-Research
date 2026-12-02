@@ -1,0 +1,124 @@
+Head Lice|1|body|hairy body/pubic skin with lice and excoriations
+Head Lice|2|face|eyelid/eyelashes (phthiriasis palpebrarum)
+Head Lice|3|body|coarse curly body/pubic hair, crab louse
+Head Lice|4|unclear|macro of nit on single hair, site unknown
+Head Lice|5|unclear|dark hair shafts macro, site not identifiable
+Head Lice|6|unclear|isolated louse specimen on background
+Head Lice|7|face|eyelashes with nits
+Head Lice|8|unclear|macro of nit on single hair, site unknown
+Head Lice|9|body|body/pubic hair with crab lice
+Head Lice|10|face|eyelashes with crab lice and nits
+Head Lice|11|face|eyelashes with crab lice and nits
+Head Lice|12|scalp|straight dark scalp-type hair with nit
+Head Lice|13|body|genital/pubic area
+Head Lice|14|scalp|long fine scalp-type hair with louse
+Head Lice|15|body|body/pubic skin with hair, lice
+Head Lice|16|face|eyelashes with nits
+Head Lice|17|body|body/pubic skin with lice
+Head Lice|18|body|dense pubic hair with lice
+Head Lice|19|body|body/pubic skin, crab louse
+Head Lice|20|face|eyelid/eyelashes
+Head Lice|21|face|eyelashes, crab louse
+Head Lice|22|face|eyelid/eyelashes
+Head Lice|23|face|eye and eyelashes
+Head Lice|24|unclear|nit on single hair, site unknown
+Head Lice|25|body|body/pubic skin with hair
+Head Lice|26|body|body/pubic skin with lice
+Head Lice|27|body|tuft of body hair (axilla/pubic?)
+Head Lice|28|body|body/pubic skin with hair
+Head Lice|29|face|eyelashes, crab louse
+Head Lice|30|face|eyelid/eyelashes
+Head Lice|31|body|body/pubic skin with hair
+Head Lice|32|face|eyelashes, crab louse close-up
+Head Lice|33|body|body/pubic skin, bite marks
+Head Lice|34|body|body/pubic hair with lice
+Head Lice|35|face|eyelashes with lice and nits
+Head Lice|36|body|body/pubic skin with hair
+Head Lice|37|scalp|nape/occipital hairline with papules, hair visible
+Head Lice|38|body|body skin with crab louse
+Head Lice|39|unclear|nit on single hair, site unknown
+Head Lice|40|unclear|blurred nit on hair, site unknown
+Head Lice|41|face|eyelashes, crab louse
+Head Lice|42|body|genital/pubic area
+Head Lice|43|face|eyelashes with lice
+Head Lice|44|unclear|removed crab lice specimens
+Head Lice|45|scalp|nape hairline with papules, hair visible
+Head Lice|46|unclear|nit on single hair, site unknown
+Head Lice|47|face|eyelid/eyelashes
+Head Lice|48|face|eyelashes with nits
+Head Lice|49|body|body/pubic skin with hair
+Head Lice|50|face|eyelashes with crab lice
+Head Lice|51|body|fine body hair with nits on pale skin
+Head Lice|52|body|body hair with crab louse and nits
+Head Lice|53|face|eyelashes with lice
+Head Lice|54|face|eyelashes with lice
+Head Lice|55|face|eyelashes, crab louse
+Head Lice|56|scalp|long grey scalp-type hair with nit
+Head Lice|57|body|body/pubic skin with excoriations
+Head Lice|58|face|eyelashes
+Head Lice|59|scalp|hair with visible scalp skin and lesion
+Head Lice|60|unclear|nit on single hair, site unknown
+Head Lice|61|face|eyelashes
+Head Lice|62|scalp|nape hairline, dark hair visible
+Head Lice|63|face|eyelashes with crab louse
+Head Lice|64|scalp|grey/dark scalp hair with nits
+Head Lice|65|face|eyelashes with crab louse
+Head Lice|66|scalp|grey scalp hair with nits
+Head Lice|67|unclear|removed crab lice specimens
+Head Lice|68|face|eyelashes
+Head Lice|69|unclear|removed crab louse specimen
+Head Lice|70|face|eye and eyelashes
+Head Lice|71|face|eyelashes with nits
+Head Lice|72|scalp|dark straight scalp hair with louse and nits
+Head Lice|73|body|dense pubic/body hair with lice
+Head Lice|74|face|eyelashes with nits
+Head Lice|75|unclear|nit on fine hair over pale skin
+Head Lice|76|face|eyelid/eyelashes
+Seborrheic Dermatitis|1|scalp|infant scalp, diffuse scaling (cradle cap)
+Seborrheic Dermatitis|2|scalp|temporal hairline plaque, hair visible
+Seborrheic Dermatitis|3|scalp|nape hairline plaque, hair visible
+Seborrheic Dermatitis|4|body|upper neck/jaw below ear
+Seborrheic Dermatitis|5|scalp|retroauricular hairline, borderline
+Seborrheic Dermatitis|6|scalp|temporal hairline plaque into hair
+Seborrheic Dermatitis|7|body|chest/back
+Seborrheic Dermatitis|8|scalp|infant scalp with scale
+Seborrheic Dermatitis|9|scalp|infant scalp with scale
+Seborrheic Dermatitis|10|face|central face erythema
+Seborrheic Dermatitis|11|scalp|infant frontal hairline crusts
+Seborrheic Dermatitis|12|scalp|infant scalp/frontal hairline scaling
+Seborrheic Dermatitis|13|scalp|retroauricular hairline, borderline
+Seborrheic Dermatitis|14|body|presternal chest
+Seborrheic Dermatitis|15|body|infant generalized (face+trunk)
+Seborrheic Dermatitis|16|body|infant trunk/arm
+Seborrheic Dermatitis|17|body|upper back
+Seborrheic Dermatitis|18|body|lateral neck
+Seborrheic Dermatitis|19|face|infant face/forehead
+Seborrheic Dermatitis|20|body|chest
+Seborrheic Dermatitis|21|body|upper back
+Seborrheic Dermatitis|22|body|neck below hairline
+Seborrheic Dermatitis|23|body|presternal chest
+Seborrheic Dermatitis|24|scalp|nape hairline plaque into hair
+Seborrheic Dermatitis|25|face|preauricular cheek
+Seborrheic Dermatitis|26|body|presternal chest
+Seborrheic Dermatitis|27|face|infant face
+Seborrheic Dermatitis|28|scalp|infant frontal hairline crusts
+Seborrheic Dermatitis|29|scalp|infant frontal hairline/brow crusts, borderline
+Seborrheic Dermatitis|30|body|neck behind ear
+Seborrheic Dermatitis|31|body|chest/shoulder
+Seborrheic Dermatitis|32|body|infant diaper area/trunk
+Seborrheic Dermatitis|33|body|neck
+Seborrheic Dermatitis|34|body|back
+Seborrheic Dermatitis|35|face|infant face
+Seborrheic Dermatitis|36|scalp|nape hairline plaque, hair visible
+Seborrheic Dermatitis|37|body|retroauricular skin/neck, no hair-bearing area
+Seborrheic Dermatitis|38|body|neck near hairline
+Seborrheic Dermatitis|39|face|preauricular cheek
+Seborrheic Dermatitis|40|scalp|infant scalp with scale
+Seborrheic Dermatitis|41|scalp|frontal hairline plaque
+Seborrheic Dermatitis|42|scalp|frontal hairline erythema band
+Seborrheic Dermatitis|43|scalp|temporal hairline plaque
+Seborrheic Dermatitis|44|unclear|skin plaques, site not identifiable
+Seborrheic Dermatitis|45|scalp|infant scalp with scale and hair
+Seborrheic Dermatitis|46|face|infant face
+Seborrheic Dermatitis|47|body|back
+Seborrheic Dermatitis|48|scalp|scalp with hair and scaling

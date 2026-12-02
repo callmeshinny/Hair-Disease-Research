@@ -1,0 +1,103 @@
+sheet,pos,tier,test,match,test_corr,match_corr
+likely_examples_Alopecia_Areata.jpg,1,likely,test/Alopecia Areata/alopecia_areata_0077.jpg,val/Alopecia Areata/alopecia_areata_0720.jpg,1.0,1.0
+likely_examples_Alopecia_Areata.jpg,2,likely,test/Alopecia Areata/alopecia_areata_0248.jpg,train/Alopecia Areata/alopecia_areata_0328.jpg,1.0,1.0
+likely_examples_Alopecia_Areata.jpg,3,likely,test/Alopecia Areata/alopecia_areata_0488.jpg,train/Alopecia Areata/alopecia_areata_0111.jpg,1.0,1.0
+likely_examples_Alopecia_Areata.jpg,4,likely,test/Alopecia Areata/alopecia_areata_0824.jpg,train/Alopecia Areata/alopecia_areata_0074.jpg,1.0,1.0
+likely_examples_Alopecia_Areata.jpg,5,likely,test/Alopecia Areata/alopecia_areata_0911.jpg,train/Alopecia Areata/alopecia_areata_0176.jpg,1.0,1.0
+likely_examples_Alopecia_Areata.jpg,6,likely,test/Alopecia Areata/alopecia_areata_0993.jpg,train/Alopecia Areata/alopecia_areata_1199.jpg,1.0,1.0
+likely_examples_Alopecia_Areata.jpg,7,likely,test/Alopecia Areata/alopecia_areata_1067.jpg,train/Alopecia Areata/alopecia_areata_0857.jpg,1.0,1.0
+likely_examples_Alopecia_Areata.jpg,8,likely,test/Alopecia Areata/alopecia_areata_1187.jpg,train/Alopecia Areata/alopecia_areata_0379.jpg,1.0,1.0
+likely_examples_Alopecia_Areata.jpg,9,likely,test/Alopecia Areata/alopecia_areata_1191.jpg,train/Alopecia Areata/alopecia_areata_0417.jpg,1.0,1.0
+likely_examples_Contact_Dermatitis.jpg,1,likely,test/Contact Dermatitis/contact_dermatitis_0145.jpg,train/Contact Dermatitis/contact_dermatitis_0684.jpg,1.0,1.0
+likely_examples_Contact_Dermatitis.jpg,2,likely,test/Contact Dermatitis/contact_dermatitis_0231.jpg,train/Contact Dermatitis/contact_dermatitis_1125.jpg,1.0,1.0
+likely_examples_Contact_Dermatitis.jpg,3,likely,test/Contact Dermatitis/contact_dermatitis_0433.jpg,train/Contact Dermatitis/contact_dermatitis_0129.jpg,1.0,1.0
+likely_examples_Contact_Dermatitis.jpg,4,likely,test/Contact Dermatitis/contact_dermatitis_0508.jpg,train/Contact Dermatitis/contact_dermatitis_1153.jpg,1.0,1.0
+likely_examples_Contact_Dermatitis.jpg,5,likely,test/Contact Dermatitis/contact_dermatitis_0589.jpg,train/Contact Dermatitis/contact_dermatitis_0398.jpg,1.0,1.0
+likely_examples_Contact_Dermatitis.jpg,6,likely,test/Contact Dermatitis/contact_dermatitis_0805.jpg,train/Contact Dermatitis/contact_dermatitis_0487.jpg,1.0,1.0
+likely_examples_Contact_Dermatitis.jpg,7,likely,test/Contact Dermatitis/contact_dermatitis_0913.jpg,train/Contact Dermatitis/contact_dermatitis_0436.jpg,1.0,1.0
+likely_examples_Contact_Dermatitis.jpg,8,likely,test/Contact Dermatitis/contact_dermatitis_0929.jpg,train/Contact Dermatitis/contact_dermatitis_1110.jpg,1.0,1.0
+likely_examples_Contact_Dermatitis.jpg,9,likely,test/Contact Dermatitis/contact_dermatitis_1083.jpg,train/Contact Dermatitis/contact_dermatitis_0493.jpg,1.0,1.0
+likely_examples_Folliculitis.jpg,1,likely,test/Folliculitis/folliculitis_0094.jpg,train/Folliculitis/folliculitis_0631.jpg,1.0,1.0
+likely_examples_Folliculitis.jpg,2,likely,test/Folliculitis/folliculitis_0245.jpg,train/Folliculitis/folliculitis_0800.jpg,1.0,1.0
+likely_examples_Folliculitis.jpg,3,likely,test/Folliculitis/folliculitis_0389.jpg,train/Folliculitis/folliculitis_0491.jpg,1.0,1.0
+likely_examples_Folliculitis.jpg,4,likely,test/Folliculitis/folliculitis_0802.jpg,train/Folliculitis/folliculitis_0192.jpg,1.0,1.0
+likely_examples_Folliculitis.jpg,5,likely,test/Folliculitis/folliculitis_0873.jpg,train/Folliculitis/folliculitis_0566.jpg,1.0,1.0
+likely_examples_Folliculitis.jpg,6,likely,test/Folliculitis/folliculitis_0926.jpg,val/Folliculitis/folliculitis_0010.jpg,1.0,1.0
+likely_examples_Folliculitis.jpg,7,likely,test/Folliculitis/folliculitis_0963.jpg,train/Folliculitis/folliculitis_0898.jpg,1.0,1.0
+likely_examples_Folliculitis.jpg,8,likely,test/Folliculitis/folliculitis_0983.jpg,train/Folliculitis/folliculitis_0900.jpg,1.0,1.0
+likely_examples_Folliculitis.jpg,9,likely,test/Folliculitis/folliculitis_1010.jpg,train/Folliculitis/folliculitis_0590.jpg,1.0,1.0
+likely_examples_Head_Lice.jpg,1,likely,test/Head Lice/head_lice_0043.jpg,val/Head Lice/head_lice_0396.jpg,1.0,1.0
+likely_examples_Head_Lice.jpg,2,likely,test/Head Lice/head_lice_0176.jpg,train/Head Lice/head_lice_0931.jpg,1.0,1.0
+likely_examples_Head_Lice.jpg,3,likely,test/Head Lice/head_lice_0199.jpg,train/Head Lice/head_lice_0207.jpg,1.0,1.0
+likely_examples_Head_Lice.jpg,4,likely,test/Head Lice/head_lice_0349.jpg,train/Head Lice/head_lice_0373.jpg,1.0,1.0
+likely_examples_Head_Lice.jpg,5,likely,test/Head Lice/head_lice_0449.jpg,train/Head Lice/head_lice_1170.jpg,1.0,1.0
+likely_examples_Head_Lice.jpg,6,likely,test/Head Lice/head_lice_0521.jpg,train/Head Lice/head_lice_0168.jpg,1.0,1.0
+likely_examples_Head_Lice.jpg,7,likely,test/Head Lice/head_lice_0559.jpg,val/Head Lice/head_lice_0292.jpg,1.0,1.0
+likely_examples_Head_Lice.jpg,8,likely,test/Head Lice/head_lice_0793.jpg,train/Head Lice/head_lice_0468.jpg,1.0,1.0
+likely_examples_Head_Lice.jpg,9,likely,test/Head Lice/head_lice_0849.jpg,train/Head Lice/head_lice_0846.jpg,1.0,1.0
+likely_examples_Lichen_Planus.jpg,1,likely,test/Lichen Planus/lichen_planus_0143.jpg,train/Lichen Planus/lichen_planus_0424.jpg,1.0,1.0
+likely_examples_Lichen_Planus.jpg,2,likely,test/Lichen Planus/lichen_planus_0239.jpg,val/Lichen Planus/lichen_planus_0940.jpg,1.0,1.0
+likely_examples_Lichen_Planus.jpg,3,likely,test/Lichen Planus/lichen_planus_0300.jpg,val/Lichen Planus/lichen_planus_0394.jpg,1.0,1.0
+likely_examples_Lichen_Planus.jpg,4,likely,test/Lichen Planus/lichen_planus_0415.jpg,train/Lichen Planus/lichen_planus_0767.jpg,1.0,1.0
+likely_examples_Lichen_Planus.jpg,5,likely,test/Lichen Planus/lichen_planus_0518.jpg,train/Lichen Planus/lichen_planus_0328.jpg,1.0,1.0
+likely_examples_Lichen_Planus.jpg,6,likely,test/Lichen Planus/lichen_planus_0519.jpg,train/Lichen Planus/lichen_planus_0010.jpg,1.0,1.0
+likely_examples_Lichen_Planus.jpg,7,likely,test/Lichen Planus/lichen_planus_0540.jpg,train/Lichen Planus/lichen_planus_1062.jpg,1.0,1.0
+likely_examples_Lichen_Planus.jpg,8,likely,test/Lichen Planus/lichen_planus_0747.jpg,train/Lichen Planus/lichen_planus_0118.jpg,1.0,1.0
+likely_examples_Lichen_Planus.jpg,9,likely,test/Lichen Planus/lichen_planus_0794.jpg,train/Lichen Planus/lichen_planus_0344.jpg,1.0,1.0
+likely_examples_Male_Pattern_Baldness.jpg,1,likely,test/Male Pattern Baldness/male_pattern_baldness_0061.jpg,val/Male Pattern Baldness/male_pattern_baldness_0539.jpg,1.0,1.0
+likely_examples_Male_Pattern_Baldness.jpg,2,likely,test/Male Pattern Baldness/male_pattern_baldness_0308.jpg,train/Male Pattern Baldness/male_pattern_baldness_1102.jpg,1.0,1.0
+likely_examples_Male_Pattern_Baldness.jpg,3,likely,test/Male Pattern Baldness/male_pattern_baldness_0404.jpg,val/Male Pattern Baldness/male_pattern_baldness_0726.jpg,1.0,1.0
+likely_examples_Male_Pattern_Baldness.jpg,4,likely,test/Male Pattern Baldness/male_pattern_baldness_0460.jpg,train/Male Pattern Baldness/male_pattern_baldness_1058.jpg,1.0,1.0
+likely_examples_Male_Pattern_Baldness.jpg,5,likely,test/Male Pattern Baldness/male_pattern_baldness_0720.jpg,train/Male Pattern Baldness/male_pattern_baldness_0728.jpg,1.0,1.0
+likely_examples_Male_Pattern_Baldness.jpg,6,likely,test/Male Pattern Baldness/male_pattern_baldness_0818.jpg,train/Male Pattern Baldness/male_pattern_baldness_0459.jpg,1.0,1.0
+likely_examples_Male_Pattern_Baldness.jpg,7,likely,test/Male Pattern Baldness/male_pattern_baldness_0879.jpg,train/Male Pattern Baldness/male_pattern_baldness_0716.jpg,1.0,1.0
+likely_examples_Male_Pattern_Baldness.jpg,8,likely,test/Male Pattern Baldness/male_pattern_baldness_0880.jpg,train/Male Pattern Baldness/male_pattern_baldness_0067.jpg,1.0,1.0
+likely_examples_Male_Pattern_Baldness.jpg,9,likely,test/Male Pattern Baldness/male_pattern_baldness_0913.jpg,val/Male Pattern Baldness/male_pattern_baldness_0526.jpg,1.0,1.0
+likely_examples_Psoriasis.jpg,1,likely,test/Psoriasis/psoriasis_0022.jpg,train/Psoriasis/psoriasis_0078.jpg,1.0,1.0
+likely_examples_Psoriasis.jpg,2,likely,test/Psoriasis/psoriasis_0296.jpg,train/Psoriasis/psoriasis_1049.jpg,1.0,1.0
+likely_examples_Psoriasis.jpg,3,likely,test/Psoriasis/psoriasis_0515.jpg,val/Psoriasis/psoriasis_0477.jpg,1.0,1.0
+likely_examples_Psoriasis.jpg,4,likely,test/Psoriasis/psoriasis_0833.jpg,val/Psoriasis/psoriasis_0441.jpg,1.0,1.0
+likely_examples_Psoriasis.jpg,5,likely,test/Psoriasis/psoriasis_0855.jpg,train/Psoriasis/psoriasis_0703.jpg,1.0,1.0
+likely_examples_Psoriasis.jpg,6,likely,test/Psoriasis/psoriasis_0919.jpg,train/Psoriasis/psoriasis_0221.jpg,1.0,1.0
+likely_examples_Psoriasis.jpg,7,likely,test/Psoriasis/psoriasis_0935.jpg,train/Psoriasis/psoriasis_0461.jpg,1.0,1.0
+likely_examples_Psoriasis.jpg,8,likely,test/Psoriasis/psoriasis_1163.jpg,val/Psoriasis/psoriasis_0716.jpg,1.0,1.0
+likely_examples_Psoriasis.jpg,9,likely,test/Psoriasis/psoriasis_1175.jpg,train/Psoriasis/psoriasis_1097.jpg,1.0,1.0
+likely_examples_Seborrheic_Dermatitis.jpg,1,likely,test/Seborrheic Dermatitis/seborrheic_dermatitis_0094.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0219.jpg,1.0,1.0
+likely_examples_Seborrheic_Dermatitis.jpg,2,likely,test/Seborrheic Dermatitis/seborrheic_dermatitis_0107.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0434.jpg,1.0,1.0
+likely_examples_Seborrheic_Dermatitis.jpg,3,likely,test/Seborrheic Dermatitis/seborrheic_dermatitis_0555.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0434.jpg,1.0,1.0
+likely_examples_Seborrheic_Dermatitis.jpg,4,likely,test/Seborrheic Dermatitis/seborrheic_dermatitis_0595.jpg,val/Seborrheic Dermatitis/seborrheic_dermatitis_0550.jpg,1.0,1.0
+likely_examples_Seborrheic_Dermatitis.jpg,5,likely,test/Seborrheic Dermatitis/seborrheic_dermatitis_0682.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0108.jpg,1.0,1.0
+likely_examples_Seborrheic_Dermatitis.jpg,6,likely,test/Seborrheic Dermatitis/seborrheic_dermatitis_0723.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0596.jpg,1.0,1.0
+likely_examples_Seborrheic_Dermatitis.jpg,7,likely,test/Seborrheic Dermatitis/seborrheic_dermatitis_0724.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0186.jpg,1.0,1.0
+likely_examples_Seborrheic_Dermatitis.jpg,8,likely,test/Seborrheic Dermatitis/seborrheic_dermatitis_0882.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0129.jpg,1.0,1.0
+likely_examples_Seborrheic_Dermatitis.jpg,9,likely,test/Seborrheic Dermatitis/seborrheic_dermatitis_0992.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0069.jpg,1.0,1.0
+likely_examples_Telogen_Effluvium.jpg,1,likely,test/Telogen Effluvium/telogen_effluvium_0037.jpg,train/Telogen Effluvium/telogen_effluvium_0205.jpg,1.0,1.0
+likely_examples_Telogen_Effluvium.jpg,2,likely,test/Telogen Effluvium/telogen_effluvium_0210.jpg,val/Telogen Effluvium/telogen_effluvium_0340.jpg,1.0,1.0
+likely_examples_Telogen_Effluvium.jpg,3,likely,test/Telogen Effluvium/telogen_effluvium_0296.jpg,val/Telogen Effluvium/telogen_effluvium_0950.jpg,1.0,1.0
+likely_examples_Telogen_Effluvium.jpg,4,likely,test/Telogen Effluvium/telogen_effluvium_0379.jpg,val/Telogen Effluvium/telogen_effluvium_0155.jpg,1.0,1.0
+likely_examples_Telogen_Effluvium.jpg,5,likely,test/Telogen Effluvium/telogen_effluvium_0469.jpg,train/Telogen Effluvium/telogen_effluvium_1025.jpg,1.0,1.0
+likely_examples_Telogen_Effluvium.jpg,6,likely,test/Telogen Effluvium/telogen_effluvium_0510.jpg,train/Telogen Effluvium/telogen_effluvium_0109.jpg,1.0,1.0
+likely_examples_Telogen_Effluvium.jpg,7,likely,test/Telogen Effluvium/telogen_effluvium_0700.jpg,train/Telogen Effluvium/telogen_effluvium_0923.jpg,1.0,1.0
+likely_examples_Telogen_Effluvium.jpg,8,likely,test/Telogen Effluvium/telogen_effluvium_1142.jpg,train/Telogen Effluvium/telogen_effluvium_0034.jpg,1.0,1.0
+likely_examples_Telogen_Effluvium.jpg,9,likely,test/Telogen Effluvium/telogen_effluvium_1170.jpg,train/Telogen Effluvium/telogen_effluvium_0467.jpg,1.0,1.0
+likely_examples_Tinea_Capitis.jpg,1,likely,test/Tinea Capitis/tinea_capitis_0196.jpg,train/Tinea Capitis/tinea_capitis_0802.jpg,1.0,1.0
+likely_examples_Tinea_Capitis.jpg,2,likely,test/Tinea Capitis/tinea_capitis_0340.jpg,train/Tinea Capitis/tinea_capitis_0855.jpg,1.0,1.0
+likely_examples_Tinea_Capitis.jpg,3,likely,test/Tinea Capitis/tinea_capitis_0582.jpg,val/Tinea Capitis/tinea_capitis_0380.jpg,1.0,1.0
+likely_examples_Tinea_Capitis.jpg,4,likely,test/Tinea Capitis/tinea_capitis_0677.jpg,train/Tinea Capitis/tinea_capitis_0766.jpg,1.0,1.0
+likely_examples_Tinea_Capitis.jpg,5,likely,test/Tinea Capitis/tinea_capitis_0739.jpg,train/Tinea Capitis/tinea_capitis_0399.jpg,1.0,1.0
+likely_examples_Tinea_Capitis.jpg,6,likely,test/Tinea Capitis/tinea_capitis_0846.jpg,train/Tinea Capitis/tinea_capitis_0829.jpg,1.0,1.0
+likely_examples_Tinea_Capitis.jpg,7,likely,test/Tinea Capitis/tinea_capitis_0864.jpg,train/Tinea Capitis/tinea_capitis_0722.jpg,1.0,1.0
+likely_examples_Tinea_Capitis.jpg,8,likely,test/Tinea Capitis/tinea_capitis_1004.jpg,train/Tinea Capitis/tinea_capitis_0792.jpg,1.0,1.0
+likely_examples_Tinea_Capitis.jpg,9,likely,test/Tinea Capitis/tinea_capitis_1179.jpg,train/Tinea Capitis/tinea_capitis_0497.jpg,1.0,1.0
+borderline_examples_d10.jpg,1,borderline_d10,test/Contact Dermatitis/contact_dermatitis_0946.jpg,val/Contact Dermatitis/contact_dermatitis_0242.jpg,1.0,1.0
+borderline_examples_d10.jpg,2,borderline_d10,test/Contact Dermatitis/contact_dermatitis_1111.jpg,train/Contact Dermatitis/contact_dermatitis_0090.jpg,1.0,1.0
+borderline_examples_d10.jpg,3,borderline_d10,test/Folliculitis/folliculitis_1187.jpg,train/Folliculitis/folliculitis_0861.jpg,1.0,1.0
+borderline_examples_d10.jpg,4,borderline_d10,test/Head Lice/head_lice_0048.jpg,train/Head Lice/head_lice_0236.jpg,1.0,1.0
+borderline_examples_d10.jpg,5,borderline_d10,test/Male Pattern Baldness/male_pattern_baldness_0236.jpg,train/Male Pattern Baldness/male_pattern_baldness_1034.jpg,1.0,1.0
+borderline_examples_d10.jpg,6,borderline_d10,test/Male Pattern Baldness/male_pattern_baldness_0695.jpg,train/Male Pattern Baldness/male_pattern_baldness_0716.jpg,1.0,1.0
+borderline_examples_d10.jpg,7,borderline_d10,test/Seborrheic Dermatitis/seborrheic_dermatitis_1133.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0520.jpg,1.0,1.0
+borderline_examples_d10.jpg,8,borderline_d10,test/Telogen Effluvium/telogen_effluvium_0412.jpg,train/Telogen Effluvium/telogen_effluvium_0017.jpg,1.0,1.0
+borderline_examples_d10.jpg,9,borderline_d10,test/Telogen Effluvium/telogen_effluvium_0702.jpg,train/Telogen Effluvium/telogen_effluvium_0219.jpg,1.0,1.0
+borderline_examples_d10.jpg,10,borderline_d10,test/Tinea Capitis/tinea_capitis_0053.jpg,train/Tinea Capitis/tinea_capitis_0899.jpg,1.0,1.0
+borderline_examples_d10.jpg,11,borderline_d10,test/Tinea Capitis/tinea_capitis_0851.jpg,train/Tinea Capitis/tinea_capitis_1083.jpg,1.0,1.0
+borderline_examples_d10.jpg,12,borderline_d10,test/Tinea Capitis/tinea_capitis_1047.jpg,val/Tinea Capitis/tinea_capitis_0689.jpg,1.0,1.0

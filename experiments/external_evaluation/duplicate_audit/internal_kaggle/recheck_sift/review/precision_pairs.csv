@@ -1,0 +1,49 @@
+precision_id,test,other,n,ncc
+Q001,test/Seborrheic Dermatitis/seborrheic_dermatitis_0858.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0372.jpg,89,0.9971
+Q002,test/Male Pattern Baldness/male_pattern_baldness_0160.jpg,train/Male Pattern Baldness/male_pattern_baldness_0478.jpg,130,0.9985
+Q003,test/Head Lice/head_lice_0576.jpg,train/Head Lice/head_lice_0575.jpg,111,0.9954
+Q004,test/Psoriasis/psoriasis_0927.jpg,train/Psoriasis/psoriasis_0123.jpg,135,0.9968
+Q005,test/Lichen Planus/lichen_planus_0439.jpg,train/Lichen Planus/lichen_planus_0087.jpg,78,0.9944
+Q006,test/Alopecia Areata/alopecia_areata_0029.jpg,train/Alopecia Areata/alopecia_areata_0801.jpg,65,0.9986
+Q007,test/Lichen Planus/lichen_planus_1036.jpg,train/Lichen Planus/lichen_planus_0118.jpg,97,0.9944
+Q008,test/Tinea Capitis/tinea_capitis_1139.jpg,train/Tinea Capitis/tinea_capitis_0407.jpg,32,0.9954
+Q009,test/Psoriasis/psoriasis_0911.jpg,train/Psoriasis/psoriasis_0123.jpg,98,0.995
+Q010,test/Contact Dermatitis/contact_dermatitis_0857.jpg,train/Contact Dermatitis/contact_dermatitis_0099.jpg,90,0.9943
+Q011,test/Head Lice/head_lice_0090.jpg,train/Head Lice/head_lice_0092.jpg,146,0.9927
+Q012,test/Alopecia Areata/alopecia_areata_0077.jpg,train/Alopecia Areata/alopecia_areata_0409.jpg,40,0.99
+Q013,test/Lichen Planus/lichen_planus_0935.jpg,val/Lichen Planus/lichen_planus_0255.jpg,88,0.9949
+Q014,test/Head Lice/head_lice_0215.jpg,train/Head Lice/head_lice_0133.jpg,56,0.9949
+Q015,test/Psoriasis/psoriasis_0841.jpg,train/Psoriasis/psoriasis_0047.jpg,163,0.9947
+Q016,test/Psoriasis/psoriasis_0104.jpg,train/Psoriasis/psoriasis_0176.jpg,67,0.9982
+Q017,test/Alopecia Areata/alopecia_areata_0807.jpg,train/Alopecia Areata/alopecia_areata_0130.jpg,85,0.9972
+Q018,test/Telogen Effluvium/telogen_effluvium_0227.jpg,train/Telogen Effluvium/telogen_effluvium_0530.jpg,40,0.9993
+Q019,test/Head Lice/head_lice_1077.jpg,train/Head Lice/head_lice_0438.jpg,111,0.9993
+Q020,test/Male Pattern Baldness/male_pattern_baldness_1075.jpg,train/Male Pattern Baldness/male_pattern_baldness_0072.jpg,116,0.9926
+Q021,test/Tinea Capitis/tinea_capitis_0026.jpg,train/Tinea Capitis/tinea_capitis_0018.jpg,79,0.9981
+Q022,test/Seborrheic Dermatitis/seborrheic_dermatitis_0875.jpg,val/Seborrheic Dermatitis/seborrheic_dermatitis_0698.jpg,121,0.9891
+Q023,test/Male Pattern Baldness/male_pattern_baldness_0247.jpg,train/Male Pattern Baldness/male_pattern_baldness_0716.jpg,28,0.9989
+Q024,test/Alopecia Areata/alopecia_areata_0339.jpg,train/Alopecia Areata/alopecia_areata_0003.jpg,146,0.9967
+Q025,test/Tinea Capitis/tinea_capitis_0279.jpg,train/Tinea Capitis/tinea_capitis_0005.jpg,36,0.996
+Q026,test/Folliculitis/folliculitis_0919.jpg,train/Folliculitis/folliculitis_0330.jpg,171,0.994
+Q027,test/Alopecia Areata/alopecia_areata_1146.jpg,train/Alopecia Areata/alopecia_areata_0171.jpg,56,0.9976
+Q028,test/Lichen Planus/lichen_planus_0379.jpg,train/Lichen Planus/lichen_planus_0154.jpg,116,0.9958
+Q029,test/Psoriasis/psoriasis_1175.jpg,train/Psoriasis/psoriasis_0158.jpg,135,0.9953
+Q030,test/Seborrheic Dermatitis/seborrheic_dermatitis_0207.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0118.jpg,75,0.995
+Q031,test/Head Lice/head_lice_0139.jpg,train/Head Lice/head_lice_0235.jpg,142,0.9958
+Q032,test/Folliculitis/folliculitis_0090.jpg,train/Folliculitis/folliculitis_0227.jpg,42,0.999
+Q033,test/Tinea Capitis/tinea_capitis_0739.jpg,train/Tinea Capitis/tinea_capitis_0399.jpg,22,0.9995
+Q034,test/Folliculitis/folliculitis_0652.jpg,train/Folliculitis/folliculitis_0261.jpg,350,0.9928
+Q035,test/Tinea Capitis/tinea_capitis_1127.jpg,train/Tinea Capitis/tinea_capitis_1171.jpg,103,0.9953
+Q036,test/Tinea Capitis/tinea_capitis_0652.jpg,train/Tinea Capitis/tinea_capitis_0054.jpg,63,0.9946
+Q037,test/Male Pattern Baldness/male_pattern_baldness_0743.jpg,train/Male Pattern Baldness/male_pattern_baldness_1058.jpg,61,0.9961
+Q038,test/Lichen Planus/lichen_planus_1119.jpg,train/Lichen Planus/lichen_planus_0070.jpg,59,0.9987
+Q039,test/Folliculitis/folliculitis_1093.jpg,train/Folliculitis/folliculitis_0129.jpg,151,0.9921
+Q040,test/Seborrheic Dermatitis/seborrheic_dermatitis_1134.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_1138.jpg,86,0.9986
+Q041,test/Seborrheic Dermatitis/seborrheic_dermatitis_1199.jpg,train/Seborrheic Dermatitis/seborrheic_dermatitis_0269.jpg,132,0.9963
+Q042,test/Male Pattern Baldness/male_pattern_baldness_0181.jpg,train/Male Pattern Baldness/male_pattern_baldness_0330.jpg,56,0.992
+Q043,test/Psoriasis/psoriasis_0449.jpg,train/Psoriasis/psoriasis_0009.jpg,68,0.9943
+Q044,test/Alopecia Areata/alopecia_areata_0069.jpg,train/Alopecia Areata/alopecia_areata_0342.jpg,132,0.9989
+Q045,test/Contact Dermatitis/contact_dermatitis_0010.jpg,val/Contact Dermatitis/contact_dermatitis_0908.jpg,49,0.9991
+Q046,test/Psoriasis/psoriasis_1001.jpg,train/Psoriasis/psoriasis_0250.jpg,168,0.9892
+Q047,test/Folliculitis/folliculitis_0215.jpg,train/Folliculitis/folliculitis_0143.jpg,106,0.9987
+Q048,test/Head Lice/head_lice_0085.jpg,train/Head Lice/head_lice_0726.jpg,25,0.99

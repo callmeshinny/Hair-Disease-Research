@@ -13,3 +13,36 @@ _tmp_ckpt_cv/
 .DS_Store
 .ipynb_checkpoints/
 __pycache__/
+
+# ---- added Dec 2026: external evaluation ----
+# Third-party external images: evaluation only, never redistribute (kept locally in data_external/)
+data_external/
+data_audited/
+external_raw/
+**/external_raw/
+fitzpatrick17k_check/
+SCIN_scalp_candidates/
+
+# Hash / distance arrays
+*.npz
+experiments/external_evaluation/**/*.npy
+
+# experiments/external_evaluation: text files only (no images)
+experiments/external_evaluation/**/*.jpg
+experiments/external_evaluation/**/*.jpeg
+experiments/external_evaluation/**/*.JPG
+experiments/external_evaluation/**/*.JPEG
+experiments/external_evaluation/**/*.png
+experiments/external_evaluation/**/*.PNG
+experiments/external_evaluation/**/*.webp
+experiments/external_evaluation/**/*.gif
+experiments/external_evaluation/**/*.bmp
+experiments/external_evaluation/**/*.tif
+experiments/external_evaluation/**/*.tiff
+experiments/external_evaluation/**/*.parquet
+experiments/external_evaluation/**/*.zip
+
+# Python env / local tool settings
+.venv/
+*.pyc
+.claude/

@@ -1,0 +1,93 @@
+{
+ "Alopecia Areata": {
+  "n": 1193,
+  "matched": 438,
+  "distinct_originals": 16,
+  "by_source": {
+   "DermNet": 416,
+   "RoyProtity": 22
+  }
+ },
+ "Contact Dermatitis": {
+  "n": 1192,
+  "matched": 1,
+  "distinct_originals": 1,
+  "by_source": {
+   "Roboflow": 1
+  }
+ },
+ "Folliculitis": {
+  "n": 1191,
+  "matched": 483,
+  "distinct_originals": 20,
+  "by_source": {
+   "RoyProtity": 298,
+   "DermNet": 164,
+   "Fitz": 9,
+   "Fitz + RoyProtity": 12
+  }
+ },
+ "Head Lice": {
+  "n": 1194,
+  "matched": 47,
+  "distinct_originals": 12,
+  "by_source": {
+   "Roboflow": 12,
+   "DermNet": 13,
+   "Mendeley": 22
+  }
+ },
+ "Lichen Planus": {
+  "n": 1194,
+  "matched": 63,
+  "distinct_originals": 2,
+  "by_source": {
+   "DermNet": 63
+  }
+ },
+ "Male Pattern Baldness": {
+  "n": 1108,
+  "matched": 0,
+  "distinct_originals": 0,
+  "by_source": {}
+ },
+ "Psoriasis": {
+  "n": 1125,
+  "matched": 250,
+  "distinct_originals": 11,
+  "by_source": {
+   "RoyProtity": 236,
+   "Fitz": 5,
+   "DermNet": 3,
+   "Fitz + RoyProtity": 1,
+   "DermNet + Fitz": 5
+  }
+ },
+ "Seborrheic Dermatitis": {
+  "n": 1153,
+  "matched": 49,
+  "distinct_originals": 15,
+  "by_source": {
+   "DermNet": 28,
+   "Roboflow": 15,
+   "DermNet + Fitz": 2,
+   "Fitz": 4
+  }
+ },
+ "Telogen Effluvium": {
+  "n": 1144,
+  "matched": 56,
+  "distinct_originals": 4,
+  "by_source": {
+   "DermNet": 56
+  }
+ },
+ "Tinea Capitis": {
+  "n": 1199,
+  "matched": 2,
+  "distinct_originals": 1,
+  "by_source": {
+   "DermNet": 2
+  }
+ }
+}

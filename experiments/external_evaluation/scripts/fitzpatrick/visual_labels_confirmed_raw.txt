@@ -1,0 +1,41 @@
+1|scalp|nape hairline with hair
+2|scalp|nape hairline with hair
+3|scalp|scalp with hair
+4|scalp|nape hairline with hair
+5|scalp|frontal hairline with hair
+6|scalp|scalp with hair
+7|scalp|vertex scalp, short hair
+8|scalp|scalp with hair
+9|scalp|scalp with hair
+10|scalp|scalp with hair
+11|body|neck skin, no hair visible
+12|scalp|scalp with hair
+13|unclear|shaved skin with follicular openings, site unclear
+14|scalp|hairline with hair
+15|scalp|retroauricular hairline with hair
+16|scalp|bald scalp/temple with ear, borderline (scalp-plus-face)
+17|scalp|scalp with hair
+18|face|ear and retroauricular skin, no hair-bearing area
+19|face|ear
+20|scalp|retroauricular hairline with hair
+21|scalp|scalp with hair
+22|scalp|scalp with hair
+23|scalp|scalp with hair
+24|scalp|scalp with crusts
+25|scalp|retroauricular hairline with hair
+26|scalp|scalp with hair
+27|scalp|scalp with hair
+28|scalp|retroauricular hairline with hair
+29|scalp|scalp with hair
+30|scalp|scalp with hair
+31|scalp|nape/retroauricular hairline with hair
+32|scalp|scalp with hair
+33|scalp|scalp with crusts
+34|scalp|nape hairline with hair
+35|scalp|nape hairline with hair
+36|face|ear; hairline only at edge
+37|scalp|frontal hairline with hair
+38|scalp|scalp with hair
+39|face|ear
+40|scalp|retroauricular hairline with hair
+41|scalp|frontal hairline + forehead

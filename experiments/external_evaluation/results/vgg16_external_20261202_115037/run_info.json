@@ -1,0 +1,4 @@
+{
+ "weights": "~/Documents/Hair Diseases/Hair-Disease-Research/results/vgg16_seed42_20261107_211549/final_model.weights.h5",
+ "tf": "2.20.0"
+}

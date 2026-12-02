@@ -1,8 +1,9 @@
 # Hair Disease Research
 
 Reproducible TensorFlow/Keras experiments for classifying 10 hair-disease
-categories. All reported runs use seed `42`, the same v3 split, and separate
-train/validation/test data. The repository contains the notebooks and
+categories. All reported runs use seed `42` and the same v3 split. **Note:** a later
+audit found that the v3 test split is not independent of the training data;
+see [External evaluation and data leakage](#external-evaluation-and-data-leakage-dec-2026). The repository contains the notebooks and
 lightweight evaluation artifacts; image datasets and model binaries are kept
 outside GitHub.
 
@@ -26,6 +27,47 @@ same v3 source split. Results trained on 5% and 100% must not be interpreted
 as a perfectly controlled model comparison; dataset size is a major
 experimental difference.
 
+## External evaluation and data leakage (Dec 2026)
+
+> **Warning:** the test results above are inflated. At least `93.7%` of the
+> Kaggle test images (`1,643` of `1,753`) are augmented copies (rotated,
+> zoomed, cropped or flipped) of training or validation images. They should
+> not be read as generalisation performance.
+
+**How this was found.** Test images were matched against all train/val images
+with perceptual hashing (padding removed, crops and mirroring) and confirmed
+with SIFT feature matching plus visual checks. The copies were most likely
+created before the train/test split: for example, `438` Alopecia Areata images
+trace back to only `16` original photographs.
+
+**External test.** VGG16 (no retraining) was evaluated on `272` scalp images
+from four independent sources, after removing every image that also appears
+in the Kaggle data:
+
+| Test set | Images | Accuracy | Balanced acc. | Macro-F1 |
+|---|---:|---:|---:|---:|
+| Kaggle v3 test split (leaked) | 1,753 | 88.82% | 88.67% | 88.53% |
+| External, certain labels | 272 | **37.9%** (95% CI 32.4–43.8%) | 43.9% | 34.4% |
+
+| Class (external) | Correct | Recall |
+|---|---:|---:|
+| Head Lice | 58/60 | 96.7% |
+| Alopecia Areata | 25/28 | 89.3% |
+| Folliculitis | 6/11 | 54.5% |
+| Tinea Capitis | 8/59 | 13.6% |
+| Psoriasis | 5/83 | 6.0% |
+| Seborrheic Dermatitis | 1/31 | 3.2% |
+
+- Sources: Fitzpatrick17k, Mendeley "32 Curated Categories" (Pediculosis
+  Capitis), DermNet, and Roy & Protity (2023).
+- No external images were found for Contact Dermatitis, Lichen Planus,
+  Telogen Effluvium, or (with certain labels) Male Pattern Baldness.
+- The model is overconfident: mean confidence is 0.93 even on wrong predictions.
+- External images are third-party material used for evaluation only and are
+  **not** stored in this repository; file lists, md5 hashes and source URLs are.
+
+Full method, tables and scripts: [experiments/external_evaluation/](experiments/external_evaluation/README.md).
+
 ## Completed runs
 
 Only runs with final metrics, predictions, and evaluation outputs are included.
@@ -38,6 +80,7 @@ checkpoints are excluded.
 - [DenseNet169 full-data single model](results/densenet169_seed42_20261023_165946/)
 - [MobileNetV2 full-data single model](results/mobilenetv2_seed42_20261021_042340/)
 - [VGG16 full-data single model](results/vgg16_seed42_20261107_211549/)
+- [VGG16 external evaluation and leakage audit](experiments/external_evaluation/README.md)
 
 ### VGG16 full-data details
 
@@ -52,7 +95,9 @@ The completed VGG16 run used all `11,693` images from the v3 split:
 - Test macro-F1: **`88.53%`**; balanced accuracy: `88.67%`.
 - Bootstrap 95% CI for accuracy: `87.28%`–`90.25%`.
 
-The result is a single fixed-split evaluation on the independent test set.
+The result is a single fixed-split evaluation. The test split shares
+augmented copies with the training data, so this figure overestimates
+performance; see the external evaluation section above.
 
 Each result directory includes the applicable configuration, test metrics,
 classification report, predictions, confusion matrices, training history,

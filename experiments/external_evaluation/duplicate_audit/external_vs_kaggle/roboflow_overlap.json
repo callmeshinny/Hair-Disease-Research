@@ -1,0 +1,12 @@
+{
+ "roboflow_sources_matched": 20,
+ "roboflow_sources": 1158,
+ "kaggle_style_matched": 16,
+ "kaggle_style": 299,
+ "other_matched": 4,
+ "kaggle_classes": {
+  "Head Lice": 12,
+  "Seborrheic Dermatitis": 15,
+  "Contact Dermatitis": 1
+ }
+}

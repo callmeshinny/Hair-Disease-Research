@@ -1,0 +1,80 @@
+1|scalp|bald occipital scalp (vitiligo + alopecia areata)
+2|scalp|bald scalp with depigmented patches
+3|body|hands (vitiligo)
+4|scalp|bald occipital scalp
+5|face|whole face
+6|scalp|forehead + frontal hairline scaling, borderline
+7|body|chest
+8|face|cheek/nose
+9|face|forehead/brows
+10|face|nose/cheek
+11|body|hairy body skin
+12|face|cheek
+13|face|whole face
+14|face|face
+15|face|forehead/brows
+16|scalp|scalp with hair and scale
+17|body|chest
+18|body|chest/neck
+19|body|chest
+20|unclear|chin/submental or fold, site unclear
+21|face|face/eyelids
+22|face|forehead/glabella
+23|face|nose/cheek
+24|scalp|infant scalp crusts (also face/axilla), borderline
+25|face|nose/cheek
+26|face|nasolabial cheeks
+27|face|nasal ala
+28|face|face
+29|face|lower face
+30|face|whole face
+31|scalp|thick crusts in scalp hair
+32|face|cheek/nose
+33|face|whole face
+34|scalp|scalp with crusts and hair
+35|scalp|scalp with scale plaques
+36|body|neck
+37|face|nose/cheek
+38|face|face
+39|face|brows
+40|face|face
+41|face|face; frontal hairline only at edge
+42|face|perioral
+43|face|nasolabial
+44|face|face
+45|face|ear
+46|face|cheek/temple
+47|face|lower face
+48|face|nasolabial
+49|face|nose/upper lip
+50|body|infant trunk/diaper
+51|face|forehead/glabella
+52|scalp|scalp with hair and yellow scale
+53|face|ear
+54|face|nasolabial cheeks
+55|face|face
+56|face|eyelid
+57|face|face profile
+58|face|face (bald scalp visible, lesions on face)
+59|face|forehead
+60|face|nose/cheeks
+61|body|hairy body skin
+62|scalp|infant scalp
+63|scalp|scalp crusts with hair
+64|face|face
+65|face|cheek/nasolabial
+66|face|face
+67|face|face
+68|face|cheek
+69|body|chest
+70|face|forehead/brows
+71|face|cheek
+72|body|back (seborrheic keratoses, not SD)
+73|face|lower face
+74|face|ear
+75|face|forehead/brows
+76|face|face
+77|face|face
+78|scalp|scalp with hair and plaque
+79|face|infant face/ear/neck
+80|body|hairy body skin

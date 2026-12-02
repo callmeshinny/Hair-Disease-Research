@@ -1,0 +1,122 @@
+{
+ "VGG16 | full test": {
+  "n": 1753,
+  "accuracy": 0.8881916714204221,
+  "macro_f1": 0.8853192057362287,
+  "errors": 196
+ },
+ "VGG16 | clean (drop likely)": {
+  "n": 344,
+  "accuracy": 0.875,
+  "macro_f1": 0.7547002071631204,
+  "errors": 43
+ },
+ "VGG16 | clean strict (drop <=d10)": {
+  "n": 158,
+  "accuracy": 0.8607594936708861,
+  "macro_f1": 0.5600539395026993,
+  "errors": 22
+ },
+ "VGG16 | clean v.strict (drop <=d12)": {
+  "n": 35,
+  "accuracy": 0.8571428571428571,
+  "macro_f1": 0.7144249512670564,
+  "errors": 5
+ },
+ "VGG16 | duplicates only (likely)": {
+  "n": 1409,
+  "accuracy": 0.8914123491838183,
+  "macro_f1": 0.8876984250906552,
+  "errors": 153
+ },
+ "InceptionV3 | full test": {
+  "n": 1753,
+  "accuracy": 0.9920136908157444,
+  "macro_f1": 0.9919090373331333,
+  "errors": 14
+ },
+ "InceptionV3 | clean (drop likely)": {
+  "n": 344,
+  "accuracy": 0.9912790697674418,
+  "macro_f1": 0.9698462889767236,
+  "errors": 3
+ },
+ "InceptionV3 | clean strict (drop <=d10)": {
+  "n": 158,
+  "accuracy": 0.9936708860759493,
+  "macro_f1": 0.9494655004859087,
+  "errors": 1
+ },
+ "InceptionV3 | clean v.strict (drop <=d12)": {
+  "n": 35,
+  "accuracy": 0.9714285714285714,
+  "macro_f1": 0.8181818181818182,
+  "errors": 1
+ },
+ "InceptionV3 | duplicates only (likely)": {
+  "n": 1409,
+  "accuracy": 0.9921930447125621,
+  "macro_f1": 0.9918212382323783,
+  "errors": 11
+ },
+ "DenseNet169 | full test": {
+  "n": 1753,
+  "accuracy": 0.9845978322875071,
+  "macro_f1": 0.9845329106720474,
+  "errors": 27
+ },
+ "DenseNet169 | clean (drop likely)": {
+  "n": 344,
+  "accuracy": 0.9796511627906976,
+  "macro_f1": 0.9862398831539487,
+  "errors": 7
+ },
+ "DenseNet169 | clean strict (drop <=d10)": {
+  "n": 158,
+  "accuracy": 0.9873417721518988,
+  "macro_f1": 0.9791558441558441,
+  "errors": 2
+ },
+ "DenseNet169 | clean v.strict (drop <=d12)": {
+  "n": 35,
+  "accuracy": 0.9714285714285714,
+  "macro_f1": 0.9700534759358289,
+  "errors": 1
+ },
+ "DenseNet169 | duplicates only (likely)": {
+  "n": 1409,
+  "accuracy": 0.985805535841022,
+  "macro_f1": 0.9847980227623434,
+  "errors": 20
+ },
+ "MobileNetV2 | full test": {
+  "n": 1753,
+  "accuracy": 0.9885909868796349,
+  "macro_f1": 0.9885180993412735,
+  "errors": 20
+ },
+ "MobileNetV2 | clean (drop likely)": {
+  "n": 344,
+  "accuracy": 0.9941860465116279,
+  "macro_f1": 0.9962466439325788,
+  "errors": 2
+ },
+ "MobileNetV2 | clean strict (drop <=d10)": {
+  "n": 158,
+  "accuracy": 0.9873417721518988,
+  "macro_f1": 0.9901831501831502,
+  "errors": 2
+ },
+ "MobileNetV2 | clean v.strict (drop <=d12)": {
+  "n": 35,
+  "accuracy": 0.9714285714285714,
+  "macro_f1": 0.9740890688259108,
+  "errors": 1
+ },
+ "MobileNetV2 | duplicates only (likely)": {
+  "n": 1409,
+  "accuracy": 0.9872249822569198,
+  "macro_f1": 0.9872346021326047,
+  "errors": 18
+ }
+}

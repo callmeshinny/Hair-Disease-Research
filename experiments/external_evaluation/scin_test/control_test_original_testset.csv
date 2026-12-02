@@ -1,0 +1,6 @@
+file,true,pred,confidence,top3,saved_pred,max_abs_diff_vs_saved_probs,correct
+Alopecia Areata/alopecia_areata_0232.jpg,Alopecia Areata,Alopecia Areata,1.0,Alopecia Areata 1.000; Male Pattern Baldness 0.000; Seborrheic Dermatitis 0.000,Alopecia Areata,1.1102230246251565e-16,True
+Contact Dermatitis/contact_dermatitis_0176.jpg,Contact Dermatitis,Contact Dermatitis,1.0,Contact Dermatitis 1.000; Seborrheic Dermatitis 0.000; Psoriasis 0.000,Contact Dermatitis,1.1102230246251565e-16,True
+Lichen Planus/lichen_planus_1175.jpg,Lichen Planus,Lichen Planus,1.0,Lichen Planus 1.000; Folliculitis 0.000; Seborrheic Dermatitis 0.000,Lichen Planus,1.1102230246251565e-16,True
+Psoriasis/psoriasis_0958.jpg,Psoriasis,Contact Dermatitis,0.8089,Contact Dermatitis 0.809; Psoriasis 0.176; Telogen Effluvium 0.012,Contact Dermatitis,1.4596101360897507e-07,False
+Tinea Capitis/tinea_capitis_0150.jpg,Tinea Capitis,Tinea Capitis,1.0,Tinea Capitis 1.000; Male Pattern Baldness 0.000; Lichen Planus 0.000,Tinea Capitis,1.0513812043200232e-13,True

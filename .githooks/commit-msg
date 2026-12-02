@@ -1,0 +1,5 @@
+#!/bin/sh
+if grep -qiE 'co-authored-by:.*(claude|anthropic|codex|openai|copilot|chatgpt|gpt|gemini|cursor|bot)|generated with|claude-session|noreply@anthropic\.com|🤖' "$1"; then
+  echo "BLOCKED: commit message contains AI attribution. Remove it." >&2
+  exit 1
+fi

@@ -1,0 +1,1333 @@
+{
+ "n_images": {
+  "certain": 272,
+  "uncertain": 73
+ },
+ "bootstrap": "2000 resamples, percentile 95% CI, seed 42",
+ "macro_note": "balanced accuracy and macro-F1 are over the true classes present in the group",
+ "variant_A": {
+  "certain": {
+   "n": 272,
+   "accuracy": 0.3786764705882353,
+   "balanced_accuracy": 0.4388451006148148,
+   "macro_f1": 0.34437959564619675,
+   "ci95": {
+    "accuracy": [
+     0.3235294117647059,
+     0.4375
+    ],
+    "balanced_accuracy": [
+     0.37790523151050953,
+     0.4963885483684458
+    ],
+    "macro_f1": [
+     0.28386586701016614,
+     0.40197386157754034
+    ]
+   },
+   "per_class": {
+    "Alopecia Areata": {
+     "support": 28,
+     "correct": 25,
+     "recall": 0.8928571428571429,
+     "f1": 0.4672897196261682,
+     "too_few_to_interpret": false
+    },
+    "Folliculitis": {
+     "support": 11,
+     "correct": 6,
+     "recall": 0.5454545454545454,
+     "f1": 0.42857142857142855,
+     "too_few_to_interpret": false
+    },
+    "Head Lice": {
+     "support": 60,
+     "correct": 58,
+     "recall": 0.9666666666666667,
+     "f1": 0.8,
+     "too_few_to_interpret": false
+    },
+    "Psoriasis": {
+     "support": 83,
+     "correct": 5,
+     "recall": 0.060240963855421686,
+     "f1": 0.10989010989010989,
+     "too_few_to_interpret": false
+    },
+    "Seborrheic Dermatitis": {
+     "support": 31,
+     "correct": 1,
+     "recall": 0.03225806451612903,
+     "f1": 0.05,
+     "too_few_to_interpret": false
+    },
+    "Tinea Capitis": {
+     "support": 59,
+     "correct": 8,
+     "recall": 0.13559322033898305,
+     "f1": 0.21052631578947367,
+     "too_few_to_interpret": false
+    }
+   },
+   "per_source": {
+    "Fitzpatrick": {
+     "n": 50,
+     "correct": 10,
+     "accuracy": 0.2,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Folliculitis": "5/9",
+      "Psoriasis": "4/18",
+      "Seborrheic Dermatitis": "1/23"
+     }
+    },
+    "Mendeley": {
+     "n": 59,
+     "correct": 58,
+     "accuracy": 0.9830508474576272,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Head Lice": "58/59"
+     }
+    },
+    "DermNet": {
+     "n": 152,
+     "correct": 33,
+     "accuracy": 0.21710526315789475,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "25/28",
+      "Head Lice": "0/1",
+      "Psoriasis": "0/56",
+      "Seborrheic Dermatitis": "0/8",
+      "Tinea Capitis": "8/59"
+     }
+    },
+    "Roy & Protity": {
+     "n": 11,
+     "correct": 2,
+     "accuracy": 0.18181818181818182,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Folliculitis": "1/2",
+      "Psoriasis": "1/9"
+     }
+    }
+   },
+   "confusion": {
+    "Alopecia Areata": {
+     "Alopecia Areata": 25,
+     "Contact Dermatitis": 2,
+     "Folliculitis": 0,
+     "Head Lice": 1,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Folliculitis": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 2,
+     "Folliculitis": 6,
+     "Head Lice": 2,
+     "Lichen Planus": 1,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Head Lice": {
+     "Alopecia Areata": 1,
+     "Contact Dermatitis": 0,
+     "Folliculitis": 0,
+     "Head Lice": 58,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 1,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Psoriasis": {
+     "Alopecia Areata": 20,
+     "Contact Dermatitis": 23,
+     "Folliculitis": 7,
+     "Head Lice": 11,
+     "Lichen Planus": 1,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 5,
+     "Seborrheic Dermatitis": 5,
+     "Telogen Effluvium": 7,
+     "Tinea Capitis": 4
+    },
+    "Seborrheic Dermatitis": {
+     "Alopecia Areata": 3,
+     "Contact Dermatitis": 7,
+     "Folliculitis": 2,
+     "Head Lice": 5,
+     "Lichen Planus": 2,
+     "Male Pattern Baldness": 3,
+     "Psoriasis": 2,
+     "Seborrheic Dermatitis": 1,
+     "Telogen Effluvium": 1,
+     "Tinea Capitis": 5
+    },
+    "Tinea Capitis": {
+     "Alopecia Areata": 30,
+     "Contact Dermatitis": 2,
+     "Folliculitis": 2,
+     "Head Lice": 8,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 3,
+     "Psoriasis": 1,
+     "Seborrheic Dermatitis": 3,
+     "Telogen Effluvium": 2,
+     "Tinea Capitis": 8
+    }
+   },
+   "predicted_absent_classes": {
+    "n": 50,
+    "share": 0.18382352941176472,
+    "by_pred": {
+     "Contact Dermatitis": 36,
+     "Telogen Effluvium": 10,
+     "Lichen Planus": 4
+    },
+    "by_true": {
+     "Psoriasis": 31,
+     "Seborrheic Dermatitis": 10,
+     "Tinea Capitis": 4,
+     "Folliculitis": 3,
+     "Alopecia Areata": 2
+    }
+   },
+   "pred_distribution": {
+    "Head Lice": 85,
+    "Alopecia Areata": 79,
+    "Contact Dermatitis": 36,
+    "Folliculitis": 17,
+    "Tinea Capitis": 17,
+    "Telogen Effluvium": 10,
+    "Seborrheic Dermatitis": 9,
+    "Psoriasis": 8,
+    "Male Pattern Baldness": 7,
+    "Lichen Planus": 4
+   },
+   "mean_confidence": {
+    "correct": 0.9922740361276359,
+    "wrong": 0.9259955931432665,
+    "n_correct": 103,
+    "n_wrong": 169,
+    "wrong_with_conf_ge_0_9": 131
+   }
+  },
+  "uncertain": {
+   "n": 73,
+   "accuracy": 0.4383561643835616,
+   "balanced_accuracy": 0.444551282051282,
+   "macro_f1": 0.3857258064516129,
+   "ci95": {
+    "accuracy": [
+     0.3287671232876712,
+     0.5616438356164384
+    ],
+    "balanced_accuracy": [
+     0.3069495506535948,
+     0.4924862461030625
+    ],
+    "macro_f1": [
+     0.29131748118676387,
+     0.4714301874595992
+    ]
+   },
+   "per_class": {
+    "Alopecia Areata": {
+     "support": 39,
+     "correct": 16,
+     "recall": 0.41025641025641024,
+     "f1": 0.5161290322580645,
+     "too_few_to_interpret": false
+    },
+    "Folliculitis": {
+     "support": 3,
+     "correct": 3,
+     "recall": 1.0,
+     "f1": 0.6,
+     "too_few_to_interpret": true
+    },
+    "Head Lice": {
+     "support": 16,
+     "correct": 13,
+     "recall": 0.8125,
+     "f1": 0.8125,
+     "too_few_to_interpret": false
+    },
+    "Male Pattern Baldness": {
+     "support": 10,
+     "correct": 0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "too_few_to_interpret": false
+    },
+    "Seborrheic Dermatitis": {
+     "support": 5,
+     "correct": 0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "too_few_to_interpret": true
+    }
+   },
+   "per_source": {
+    "Fitzpatrick": {
+     "n": 10,
+     "correct": 6,
+     "accuracy": 0.6,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "0/3",
+      "Head Lice": "6/7"
+     }
+    },
+    "Mendeley": {
+     "n": 6,
+     "correct": 4,
+     "accuracy": 0.6666666666666666,
+     "too_few_to_interpret": true,
+     "by_class": {
+      "Head Lice": "4/6"
+     }
+    },
+    "DermNet": {
+     "n": 22,
+     "correct": 7,
+     "accuracy": 0.3181818181818182,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "1/1",
+      "Folliculitis": "3/3",
+      "Head Lice": "3/3",
+      "Male Pattern Baldness": "0/10",
+      "Seborrheic Dermatitis": "0/5"
+     }
+    },
+    "Roy & Protity": {
+     "n": 35,
+     "correct": 15,
+     "accuracy": 0.42857142857142855,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "15/35"
+     }
+    }
+   },
+   "confusion": {
+    "Alopecia Areata": {
+     "Alopecia Areata": 16,
+     "Contact Dermatitis": 6,
+     "Folliculitis": 3,
+     "Head Lice": 3,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 6,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 2,
+     "Tinea Capitis": 3
+    },
+    "Folliculitis": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 0,
+     "Folliculitis": 3,
+     "Head Lice": 0,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Head Lice": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 1,
+     "Folliculitis": 1,
+     "Head Lice": 13,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 1,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Male Pattern Baldness": {
+     "Alopecia Areata": 7,
+     "Contact Dermatitis": 0,
+     "Folliculitis": 0,
+     "Head Lice": 0,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 1,
+     "Telogen Effluvium": 2,
+     "Tinea Capitis": 0
+    },
+    "Seborrheic Dermatitis": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 2,
+     "Folliculitis": 0,
+     "Head Lice": 0,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 3
+    }
+   },
+   "predicted_absent_classes": {
+    "n": 13,
+    "share": 0.1780821917808219,
+    "by_pred": {
+     "Contact Dermatitis": 9,
+     "Telogen Effluvium": 4
+    },
+    "by_true": {
+     "Alopecia Areata": 8,
+     "Male Pattern Baldness": 2,
+     "Seborrheic Dermatitis": 2,
+     "Head Lice": 1
+    }
+   },
+   "pred_distribution": {
+    "Alopecia Areata": 23,
+    "Head Lice": 16,
+    "Contact Dermatitis": 9,
+    "Male Pattern Baldness": 7,
+    "Folliculitis": 7,
+    "Tinea Capitis": 6,
+    "Telogen Effluvium": 4,
+    "Seborrheic Dermatitis": 1
+   },
+   "mean_confidence": {
+    "correct": 0.9638953358220046,
+    "wrong": 0.9536148045871082,
+    "n_correct": 32,
+    "n_wrong": 41,
+    "wrong_with_conf_ge_0_9": 35
+   }
+  },
+  "all (certain+uncertain)": {
+   "n": 345,
+   "accuracy": 0.391304347826087,
+   "balanced_accuracy": 0.34465998995036823,
+   "macro_f1": 0.3013773600146955,
+   "ci95": {
+    "accuracy": [
+     0.34202898550724636,
+     0.4405797101449275
+    ],
+    "balanced_accuracy": [
+     0.3003598969130508,
+     0.3903978250025714
+    ],
+    "macro_f1": [
+     0.25604410392623045,
+     0.34103558406278006
+    ]
+   },
+   "per_class": {
+    "Alopecia Areata": {
+     "support": 67,
+     "correct": 41,
+     "recall": 0.6119402985074627,
+     "f1": 0.48520710059171596,
+     "too_few_to_interpret": false
+    },
+    "Folliculitis": {
+     "support": 14,
+     "correct": 9,
+     "recall": 0.6428571428571429,
+     "f1": 0.47368421052631576,
+     "too_few_to_interpret": false
+    },
+    "Head Lice": {
+     "support": 76,
+     "correct": 71,
+     "recall": 0.9342105263157895,
+     "f1": 0.8022598870056498,
+     "too_few_to_interpret": false
+    },
+    "Male Pattern Baldness": {
+     "support": 10,
+     "correct": 0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "too_few_to_interpret": false
+    },
+    "Psoriasis": {
+     "support": 83,
+     "correct": 5,
+     "recall": 0.060240963855421686,
+     "f1": 0.10989010989010989,
+     "too_few_to_interpret": false
+    },
+    "Seborrheic Dermatitis": {
+     "support": 36,
+     "correct": 1,
+     "recall": 0.027777777777777776,
+     "f1": 0.043478260869565216,
+     "too_few_to_interpret": false
+    },
+    "Tinea Capitis": {
+     "support": 59,
+     "correct": 8,
+     "recall": 0.13559322033898305,
+     "f1": 0.1951219512195122,
+     "too_few_to_interpret": false
+    }
+   },
+   "per_source": {
+    "Fitzpatrick": {
+     "n": 60,
+     "correct": 16,
+     "accuracy": 0.26666666666666666,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "0/3",
+      "Folliculitis": "5/9",
+      "Head Lice": "6/7",
+      "Psoriasis": "4/18",
+      "Seborrheic Dermatitis": "1/23"
+     }
+    },
+    "Mendeley": {
+     "n": 65,
+     "correct": 62,
+     "accuracy": 0.9538461538461539,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Head Lice": "62/65"
+     }
+    },
+    "DermNet": {
+     "n": 174,
+     "correct": 40,
+     "accuracy": 0.22988505747126436,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "26/29",
+      "Folliculitis": "3/3",
+      "Head Lice": "3/4",
+      "Male Pattern Baldness": "0/10",
+      "Psoriasis": "0/56",
+      "Seborrheic Dermatitis": "0/13",
+      "Tinea Capitis": "8/59"
+     }
+    },
+    "Roy & Protity": {
+     "n": 46,
+     "correct": 17,
+     "accuracy": 0.3695652173913043,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "15/35",
+      "Folliculitis": "1/2",
+      "Psoriasis": "1/9"
+     }
+    }
+   },
+   "confusion": {
+    "Alopecia Areata": {
+     "Alopecia Areata": 41,
+     "Contact Dermatitis": 8,
+     "Folliculitis": 3,
+     "Head Lice": 4,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 6,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 2,
+     "Tinea Capitis": 3
+    },
+    "Folliculitis": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 2,
+     "Folliculitis": 9,
+     "Head Lice": 2,
+     "Lichen Planus": 1,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Head Lice": {
+     "Alopecia Areata": 1,
+     "Contact Dermatitis": 1,
+     "Folliculitis": 1,
+     "Head Lice": 71,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 2,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Male Pattern Baldness": {
+     "Alopecia Areata": 7,
+     "Contact Dermatitis": 0,
+     "Folliculitis": 0,
+     "Head Lice": 0,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 1,
+     "Telogen Effluvium": 2,
+     "Tinea Capitis": 0
+    },
+    "Psoriasis": {
+     "Alopecia Areata": 20,
+     "Contact Dermatitis": 23,
+     "Folliculitis": 7,
+     "Head Lice": 11,
+     "Lichen Planus": 1,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 5,
+     "Seborrheic Dermatitis": 5,
+     "Telogen Effluvium": 7,
+     "Tinea Capitis": 4
+    },
+    "Seborrheic Dermatitis": {
+     "Alopecia Areata": 3,
+     "Contact Dermatitis": 9,
+     "Folliculitis": 2,
+     "Head Lice": 5,
+     "Lichen Planus": 2,
+     "Male Pattern Baldness": 3,
+     "Psoriasis": 2,
+     "Seborrheic Dermatitis": 1,
+     "Telogen Effluvium": 1,
+     "Tinea Capitis": 8
+    },
+    "Tinea Capitis": {
+     "Alopecia Areata": 30,
+     "Contact Dermatitis": 2,
+     "Folliculitis": 2,
+     "Head Lice": 8,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 3,
+     "Psoriasis": 1,
+     "Seborrheic Dermatitis": 3,
+     "Telogen Effluvium": 2,
+     "Tinea Capitis": 8
+    }
+   },
+   "predicted_absent_classes": {
+    "n": 63,
+    "share": 0.1826086956521739,
+    "by_pred": {
+     "Contact Dermatitis": 45,
+     "Telogen Effluvium": 14,
+     "Lichen Planus": 4
+    },
+    "by_true": {
+     "Psoriasis": 31,
+     "Seborrheic Dermatitis": 12,
+     "Alopecia Areata": 10,
+     "Tinea Capitis": 4,
+     "Folliculitis": 3,
+     "Male Pattern Baldness": 2,
+     "Head Lice": 1
+    }
+   },
+   "pred_distribution": {
+    "Alopecia Areata": 102,
+    "Head Lice": 101,
+    "Contact Dermatitis": 45,
+    "Folliculitis": 24,
+    "Tinea Capitis": 23,
+    "Male Pattern Baldness": 14,
+    "Telogen Effluvium": 14,
+    "Seborrheic Dermatitis": 10,
+    "Psoriasis": 8,
+    "Lichen Planus": 4
+   },
+   "mean_confidence": {
+    "correct": 0.9855472330922271,
+    "wrong": 0.9313879153775404,
+    "n_correct": 135,
+    "n_wrong": 210,
+    "wrong_with_conf_ge_0_9": 166
+   }
+  }
+ },
+ "variant_B": {
+  "certain": {
+   "n": 272,
+   "accuracy": 0.3713235294117647,
+   "balanced_accuracy": 0.4482603901222608,
+   "macro_f1": 0.32941041594976633,
+   "ci95": {
+    "accuracy": [
+     0.3161764705882353,
+     0.43014705882352944
+    ],
+    "balanced_accuracy": [
+     0.3887685124309167,
+     0.5071048820367875
+    ],
+    "macro_f1": [
+     0.27272439194684533,
+     0.3799684306956406
+    ]
+   },
+   "per_class": {
+    "Alopecia Areata": {
+     "support": 28,
+     "correct": 24,
+     "recall": 0.8571428571428571,
+     "f1": 0.4948453608247423,
+     "too_few_to_interpret": false
+    },
+    "Folliculitis": {
+     "support": 11,
+     "correct": 7,
+     "recall": 0.6363636363636364,
+     "f1": 0.35,
+     "too_few_to_interpret": false
+    },
+    "Head Lice": {
+     "support": 60,
+     "correct": 57,
+     "recall": 0.95,
+     "f1": 0.7651006711409396,
+     "too_few_to_interpret": false
+    },
+    "Psoriasis": {
+     "support": 83,
+     "correct": 1,
+     "recall": 0.012048192771084338,
+     "f1": 0.022988505747126436,
+     "too_few_to_interpret": false
+    },
+    "Seborrheic Dermatitis": {
+     "support": 31,
+     "correct": 2,
+     "recall": 0.06451612903225806,
+     "f1": 0.10256410256410256,
+     "too_few_to_interpret": false
+    },
+    "Tinea Capitis": {
+     "support": 59,
+     "correct": 10,
+     "recall": 0.1694915254237288,
+     "f1": 0.24096385542168675,
+     "too_few_to_interpret": false
+    }
+   },
+   "per_source": {
+    "Fitzpatrick": {
+     "n": 50,
+     "correct": 10,
+     "accuracy": 0.2,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Folliculitis": "7/9",
+      "Psoriasis": "1/18",
+      "Seborrheic Dermatitis": "2/23"
+     }
+    },
+    "Mendeley": {
+     "n": 59,
+     "correct": 56,
+     "accuracy": 0.9491525423728814,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Head Lice": "56/59"
+     }
+    },
+    "DermNet": {
+     "n": 152,
+     "correct": 35,
+     "accuracy": 0.23026315789473684,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "24/28",
+      "Head Lice": "1/1",
+      "Psoriasis": "0/56",
+      "Seborrheic Dermatitis": "0/8",
+      "Tinea Capitis": "10/59"
+     }
+    },
+    "Roy & Protity": {
+     "n": 11,
+     "correct": 0,
+     "accuracy": 0.0,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Folliculitis": "0/2",
+      "Psoriasis": "0/9"
+     }
+    }
+   },
+   "confusion": {
+    "Alopecia Areata": {
+     "Alopecia Areata": 24,
+     "Contact Dermatitis": 1,
+     "Folliculitis": 0,
+     "Head Lice": 2,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 1,
+     "Tinea Capitis": 0
+    },
+    "Folliculitis": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 0,
+     "Folliculitis": 7,
+     "Head Lice": 3,
+     "Lichen Planus": 1,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Head Lice": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 1,
+     "Folliculitis": 1,
+     "Head Lice": 57,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 1,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Psoriasis": {
+     "Alopecia Areata": 18,
+     "Contact Dermatitis": 20,
+     "Folliculitis": 17,
+     "Head Lice": 10,
+     "Lichen Planus": 3,
+     "Male Pattern Baldness": 1,
+     "Psoriasis": 1,
+     "Seborrheic Dermatitis": 3,
+     "Telogen Effluvium": 4,
+     "Tinea Capitis": 6
+    },
+    "Seborrheic Dermatitis": {
+     "Alopecia Areata": 5,
+     "Contact Dermatitis": 4,
+     "Folliculitis": 3,
+     "Head Lice": 5,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 2,
+     "Psoriasis": 2,
+     "Seborrheic Dermatitis": 2,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 8
+    },
+    "Tinea Capitis": {
+     "Alopecia Areata": 22,
+     "Contact Dermatitis": 3,
+     "Folliculitis": 1,
+     "Head Lice": 12,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 3,
+     "Psoriasis": 1,
+     "Seborrheic Dermatitis": 3,
+     "Telogen Effluvium": 4,
+     "Tinea Capitis": 10
+    }
+   },
+   "predicted_absent_classes": {
+    "n": 42,
+    "share": 0.15441176470588236,
+    "by_pred": {
+     "Contact Dermatitis": 29,
+     "Telogen Effluvium": 9,
+     "Lichen Planus": 4
+    },
+    "by_true": {
+     "Psoriasis": 27,
+     "Tinea Capitis": 7,
+     "Seborrheic Dermatitis": 4,
+     "Alopecia Areata": 2,
+     "Folliculitis": 1,
+     "Head Lice": 1
+    }
+   },
+   "pred_distribution": {
+    "Head Lice": 89,
+    "Alopecia Areata": 69,
+    "Contact Dermatitis": 29,
+    "Folliculitis": 29,
+    "Tinea Capitis": 24,
+    "Telogen Effluvium": 9,
+    "Seborrheic Dermatitis": 8,
+    "Male Pattern Baldness": 7,
+    "Lichen Planus": 4,
+    "Psoriasis": 4
+   },
+   "mean_confidence": {
+    "correct": 0.978331353989237,
+    "wrong": 0.9215699933296334,
+    "n_correct": 101,
+    "n_wrong": 171,
+    "wrong_with_conf_ge_0_9": 130
+   }
+  },
+  "uncertain": {
+   "n": 73,
+   "accuracy": 0.4520547945205479,
+   "balanced_accuracy": 0.48455128205128206,
+   "macro_f1": 0.4014400921658986,
+   "ci95": {
+    "accuracy": [
+     0.3424657534246575,
+     0.5616438356164384
+    ],
+    "balanced_accuracy": [
+     0.3500857028858055,
+     0.5895068270223066
+    ],
+    "macro_f1": [
+     0.2880780954498585,
+     0.511332448913094
+    ]
+   },
+   "per_class": {
+    "Alopecia Areata": {
+     "support": 39,
+     "correct": 16,
+     "recall": 0.41025641025641024,
+     "f1": 0.5161290322580645,
+     "too_few_to_interpret": false
+    },
+    "Folliculitis": {
+     "support": 3,
+     "correct": 3,
+     "recall": 1.0,
+     "f1": 0.42857142857142855,
+     "too_few_to_interpret": true
+    },
+    "Head Lice": {
+     "support": 16,
+     "correct": 13,
+     "recall": 0.8125,
+     "f1": 0.8125,
+     "too_few_to_interpret": false
+    },
+    "Male Pattern Baldness": {
+     "support": 10,
+     "correct": 0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "too_few_to_interpret": false
+    },
+    "Seborrheic Dermatitis": {
+     "support": 5,
+     "correct": 1,
+     "recall": 0.2,
+     "f1": 0.25,
+     "too_few_to_interpret": true
+    }
+   },
+   "per_source": {
+    "Fitzpatrick": {
+     "n": 10,
+     "correct": 6,
+     "accuracy": 0.6,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "0/3",
+      "Head Lice": "6/7"
+     }
+    },
+    "Mendeley": {
+     "n": 6,
+     "correct": 4,
+     "accuracy": 0.6666666666666666,
+     "too_few_to_interpret": true,
+     "by_class": {
+      "Head Lice": "4/6"
+     }
+    },
+    "DermNet": {
+     "n": 22,
+     "correct": 8,
+     "accuracy": 0.36363636363636365,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "1/1",
+      "Folliculitis": "3/3",
+      "Head Lice": "3/3",
+      "Male Pattern Baldness": "0/10",
+      "Seborrheic Dermatitis": "1/5"
+     }
+    },
+    "Roy & Protity": {
+     "n": 35,
+     "correct": 15,
+     "accuracy": 0.42857142857142855,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "15/35"
+     }
+    }
+   },
+   "confusion": {
+    "Alopecia Areata": {
+     "Alopecia Areata": 16,
+     "Contact Dermatitis": 4,
+     "Folliculitis": 6,
+     "Head Lice": 3,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 4,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 2,
+     "Telogen Effluvium": 1,
+     "Tinea Capitis": 3
+    },
+    "Folliculitis": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 0,
+     "Folliculitis": 3,
+     "Head Lice": 0,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Head Lice": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 1,
+     "Folliculitis": 1,
+     "Head Lice": 13,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 1,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Male Pattern Baldness": {
+     "Alopecia Areata": 7,
+     "Contact Dermatitis": 0,
+     "Folliculitis": 0,
+     "Head Lice": 0,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 3,
+     "Tinea Capitis": 0
+    },
+    "Seborrheic Dermatitis": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 1,
+     "Folliculitis": 1,
+     "Head Lice": 0,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 1,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 2
+    }
+   },
+   "predicted_absent_classes": {
+    "n": 10,
+    "share": 0.136986301369863,
+    "by_pred": {
+     "Contact Dermatitis": 6,
+     "Telogen Effluvium": 4
+    },
+    "by_true": {
+     "Alopecia Areata": 5,
+     "Male Pattern Baldness": 3,
+     "Head Lice": 1,
+     "Seborrheic Dermatitis": 1
+    }
+   },
+   "pred_distribution": {
+    "Alopecia Areata": 23,
+    "Head Lice": 16,
+    "Folliculitis": 11,
+    "Contact Dermatitis": 6,
+    "Tinea Capitis": 5,
+    "Male Pattern Baldness": 5,
+    "Telogen Effluvium": 4,
+    "Seborrheic Dermatitis": 3
+   },
+   "mean_confidence": {
+    "correct": 0.9695325074899999,
+    "wrong": 0.9335084611966312,
+    "n_correct": 33,
+    "n_wrong": 40,
+    "wrong_with_conf_ge_0_9": 31
+   }
+  },
+  "all (certain+uncertain)": {
+   "n": 345,
+   "accuracy": 0.3884057971014493,
+   "balanced_accuracy": 0.3567466175379918,
+   "macro_f1": 0.28927378498996925,
+   "ci95": {
+    "accuracy": [
+     0.3391304347826087,
+     0.4405797101449275
+    ],
+    "balanced_accuracy": [
+     0.3121960983171608,
+     0.39999696255885064
+    ],
+    "macro_f1": [
+     0.24840803533835293,
+     0.32820305390159266
+    ]
+   },
+   "per_class": {
+    "Alopecia Areata": {
+     "support": 67,
+     "correct": 40,
+     "recall": 0.5970149253731343,
+     "f1": 0.5031446540880503,
+     "too_few_to_interpret": false
+    },
+    "Folliculitis": {
+     "support": 14,
+     "correct": 10,
+     "recall": 0.7142857142857143,
+     "f1": 0.37037037037037035,
+     "too_few_to_interpret": false
+    },
+    "Head Lice": {
+     "support": 76,
+     "correct": 70,
+     "recall": 0.9210526315789473,
+     "f1": 0.7734806629834254,
+     "too_few_to_interpret": false
+    },
+    "Male Pattern Baldness": {
+     "support": 10,
+     "correct": 0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "too_few_to_interpret": false
+    },
+    "Psoriasis": {
+     "support": 83,
+     "correct": 1,
+     "recall": 0.012048192771084338,
+     "f1": 0.022988505747126436,
+     "too_few_to_interpret": false
+    },
+    "Seborrheic Dermatitis": {
+     "support": 36,
+     "correct": 3,
+     "recall": 0.08333333333333333,
+     "f1": 0.1276595744680851,
+     "too_few_to_interpret": false
+    },
+    "Tinea Capitis": {
+     "support": 59,
+     "correct": 10,
+     "recall": 0.1694915254237288,
+     "f1": 0.22727272727272727,
+     "too_few_to_interpret": false
+    }
+   },
+   "per_source": {
+    "Fitzpatrick": {
+     "n": 60,
+     "correct": 16,
+     "accuracy": 0.26666666666666666,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "0/3",
+      "Folliculitis": "7/9",
+      "Head Lice": "6/7",
+      "Psoriasis": "1/18",
+      "Seborrheic Dermatitis": "2/23"
+     }
+    },
+    "Mendeley": {
+     "n": 65,
+     "correct": 60,
+     "accuracy": 0.9230769230769231,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Head Lice": "60/65"
+     }
+    },
+    "DermNet": {
+     "n": 174,
+     "correct": 43,
+     "accuracy": 0.2471264367816092,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "25/29",
+      "Folliculitis": "3/3",
+      "Head Lice": "4/4",
+      "Male Pattern Baldness": "0/10",
+      "Psoriasis": "0/56",
+      "Seborrheic Dermatitis": "1/13",
+      "Tinea Capitis": "10/59"
+     }
+    },
+    "Roy & Protity": {
+     "n": 46,
+     "correct": 15,
+     "accuracy": 0.32608695652173914,
+     "too_few_to_interpret": false,
+     "by_class": {
+      "Alopecia Areata": "15/35",
+      "Folliculitis": "0/2",
+      "Psoriasis": "0/9"
+     }
+    }
+   },
+   "confusion": {
+    "Alopecia Areata": {
+     "Alopecia Areata": 40,
+     "Contact Dermatitis": 5,
+     "Folliculitis": 6,
+     "Head Lice": 5,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 4,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 2,
+     "Telogen Effluvium": 2,
+     "Tinea Capitis": 3
+    },
+    "Folliculitis": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 0,
+     "Folliculitis": 10,
+     "Head Lice": 3,
+     "Lichen Planus": 1,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Head Lice": {
+     "Alopecia Areata": 0,
+     "Contact Dermatitis": 2,
+     "Folliculitis": 2,
+     "Head Lice": 70,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 2,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 0
+    },
+    "Male Pattern Baldness": {
+     "Alopecia Areata": 7,
+     "Contact Dermatitis": 0,
+     "Folliculitis": 0,
+     "Head Lice": 0,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 0,
+     "Psoriasis": 0,
+     "Seborrheic Dermatitis": 0,
+     "Telogen Effluvium": 3,
+     "Tinea Capitis": 0
+    },
+    "Psoriasis": {
+     "Alopecia Areata": 18,
+     "Contact Dermatitis": 20,
+     "Folliculitis": 17,
+     "Head Lice": 10,
+     "Lichen Planus": 3,
+     "Male Pattern Baldness": 1,
+     "Psoriasis": 1,
+     "Seborrheic Dermatitis": 3,
+     "Telogen Effluvium": 4,
+     "Tinea Capitis": 6
+    },
+    "Seborrheic Dermatitis": {
+     "Alopecia Areata": 5,
+     "Contact Dermatitis": 5,
+     "Folliculitis": 4,
+     "Head Lice": 5,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 2,
+     "Psoriasis": 2,
+     "Seborrheic Dermatitis": 3,
+     "Telogen Effluvium": 0,
+     "Tinea Capitis": 10
+    },
+    "Tinea Capitis": {
+     "Alopecia Areata": 22,
+     "Contact Dermatitis": 3,
+     "Folliculitis": 1,
+     "Head Lice": 12,
+     "Lichen Planus": 0,
+     "Male Pattern Baldness": 3,
+     "Psoriasis": 1,
+     "Seborrheic Dermatitis": 3,
+     "Telogen Effluvium": 4,
+     "Tinea Capitis": 10
+    }
+   },
+   "predicted_absent_classes": {
+    "n": 52,
+    "share": 0.15072463768115943,
+    "by_pred": {
+     "Contact Dermatitis": 35,
+     "Telogen Effluvium": 13,
+     "Lichen Planus": 4
+    },
+    "by_true": {
+     "Psoriasis": 27,
+     "Alopecia Areata": 7,
+     "Tinea Capitis": 7,
+     "Seborrheic Dermatitis": 5,
+     "Male Pattern Baldness": 3,
+     "Head Lice": 2,
+     "Folliculitis": 1
+    }
+   },
+   "pred_distribution": {
+    "Head Lice": 105,
+    "Alopecia Areata": 92,
+    "Folliculitis": 40,
+    "Contact Dermatitis": 35,
+    "Tinea Capitis": 29,
+    "Telogen Effluvium": 13,
+    "Male Pattern Baldness": 12,
+    "Seborrheic Dermatitis": 11,
+    "Lichen Planus": 4,
+    "Psoriasis": 4
+   },
+   "mean_confidence": {
+    "correct": 0.9761644738812159,
+    "wrong": 0.9238332099868841,
+    "n_correct": 134,
+    "n_wrong": 211,
+    "wrong_with_conf_ge_0_9": 161
+   }
+  }
+ },
+ "A_vs_B_same_prediction": {
+  "certain": {
+   "same": 206,
+   "n": 272
+  },
+  "uncertain": {
+   "same": 55,
+   "n": 73
+  }
+ }
+}

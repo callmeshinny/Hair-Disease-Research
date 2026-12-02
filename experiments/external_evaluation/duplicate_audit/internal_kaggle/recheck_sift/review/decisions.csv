@@ -1,0 +1,10 @@
+sample_id,decision,note
+S0001,different,
+S0002,different,
+S0003,same,crop
+S0004,different,
+S0005,different,
+S0006,different,
+S0007,same,mirrored+rotated
+S0008,different,
+S0009,different,
